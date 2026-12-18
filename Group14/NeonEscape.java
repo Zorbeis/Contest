@@ -1,3 +1,4 @@
+//仮置き、前回のgpt案をそのままコードにしたもの
 package Group14;
 
 import javafx.application.Application;
