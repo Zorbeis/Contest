@@ -16,7 +16,11 @@
             "name": "MapGame",
             "request": "launch",
             "mainClass": "MapGame",
+<<<<<<< HEAD
             "projectName": "Contest_33f3d374"
+=======
+            "projectName": "Contest_731f7329"
+>>>>>>> a87d9fc610cd3a1bee25da3635a99fb4d6cd5282
         }
     ]
 }
